@@ -1,6 +1,11 @@
+    li > span{
+      background-color: rgba(204, 255, 162, 0.651);
+      color: rgba(0, 128, 0, 0.753);
+    }
     .concluida {
       text-decoration: line-through;
-      color: gray;
+      color: rgba(247, 0, 0, 0.836);
+      background-color: rgba(255, 193, 193, 0.623);
     }
     .filtros .btn.active {
       font-weight: bold;
